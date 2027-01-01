@@ -4,9 +4,15 @@
 
 <p align="center"><a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX.exe"><strong>↓ Download SnapFX for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX-Windows-x64.zip">Portable ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest">Release notes</a></p>
 
-<p align="center"><a href="https://syfx.dev/snapfx/#demo"><img src="media/snapfx.gif" width="800" alt="Adding an arrow, hiding a location and copying the edited screenshot in SnapFX"></a></p>
+## Watch SnapFX in action
 
-<p align="center"><a href="https://syfx.dev/snapfx/#demo"><strong>Watch the 33-second demo</strong></a> &nbsp; · &nbsp; <a href="media/snapfx.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="media/snapfx-vertical.mp4">Vertical MP4</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/download/v0.3.2/SnapFX-Extended-Widescreen.mp4">Original 1080p60</a></p>
+| Preview | Play an intro |
+| :---: | :--- |
+| [![Meet SnapFX](media/snapfx.jpg)](https://syfx.dev/snapfx/#demo) | [**Meet SnapFX**](https://syfx.dev/snapfx/#demo) · 0:19<br>Capture a long page, copy text and pin a screenshot above your notes.<br>[Widescreen](media/snapfx.mp4) · [Vertical](media/snapfx-vertical.mp4) |
+| [![Hide a location](media/snapfx-redact.jpg)](https://syfx.dev/snapfx/#redact) | [**Hide a location**](https://syfx.dev/snapfx/#redact) · 0:17<br>Point out the cabin, cover the coordinates and paste the edited shot.<br>[Widescreen](media/snapfx-redact.mp4) · [Vertical](media/snapfx-redact-vertical.mp4) |
+| [![Separate audio tracks · Preview](media/snapfx-audio.jpg)](https://syfx.dev/snapfx/#audio) | [**Separate audio tracks · Preview**](https://syfx.dev/snapfx/#audio) · 0:17<br>Record the mic and screen separately, then lower the music in an editor.<br>[Widescreen](media/snapfx-audio.mp4) · [Vertical](media/snapfx-audio-vertical.mp4) |
+
+Separate audio tracks are a preview. In v0.3.3, SnapFX mixes system sound and your microphone into one track.
 
 ## Quick start
 
