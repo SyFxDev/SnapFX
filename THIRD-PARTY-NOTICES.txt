@@ -1,4 +1,4 @@
-SnapFX 0.3.2 | Third-party notices
+SnapFX 0.3.3 | Third-party notices
 
 These notices apply only to the individual third-party components named below.
 

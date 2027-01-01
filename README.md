@@ -1,43 +1,55 @@
-<h1 align="center"><img src="media/header.png" width="360" alt="SnapFX"></h1>
-<p align="center"><strong>Take screenshots, record MP4 videos and make looping GIFs on Windows.</strong><br>One portable app. Captures stay on your PC.</p>
-<p align="center"><a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX.exe"><strong>Download for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX-Windows-x64.zip">Portable ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest">Release notes</a></p>
+<h1 align="center"><img src="media/header.png" width="390" alt="SnapFX"></h1>
 
-<p align="center"><img src="media/editor.png" width="900" alt="SnapFX editor with an arrow pointing to a cabin beside a mountain lake"></p>
+<p align="center"><strong>Capture a screenshot, record an MP4 or make a looping GIF on Windows.</strong><br>One portable app. No account needed. Your captures stay on your PC.</p>
 
-## Get started
+<p align="center"><a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX.exe"><strong>↓ Download SnapFX for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX-Windows-x64.zip">Portable ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest">Release notes</a></p>
 
-Download **SnapFX.exe** and run it on 64-bit Windows 10 or 11. If you choose the ZIP, extract it first. The app is unsigned, so Windows may show an unknown publisher warning. The [release page](https://github.com/SyFxDev/SnapFX/releases/latest) includes SHA-256 checksums.
+<p align="center"><a href="https://syfx.dev/snapfx/#demo"><img src="media/snapfx.gif" width="800" alt="Adding an arrow, hiding a location and copying the edited screenshot in SnapFX"></a></p>
 
-| Default shortcut | Action |
-| --- | --- |
-| **Ctrl + Shift + 7** | Capture a region |
-| **Ctrl + Shift + 8** | Start or stop an MP4 recording |
-| **Ctrl + Shift + 9** | Start or stop a GIF recording |
+<p align="center"><a href="https://syfx.dev/snapfx/#demo"><strong>Watch the 33-second demo</strong></a> &nbsp; · &nbsp; <a href="media/snapfx.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="media/snapfx-vertical.mp4">Vertical MP4</a></p>
 
-Use the number row. These shortcuts work from the system tray. Click the shortcut on its tab to change it. If another app already uses the combination, check the shortcut shown in SnapFX.
+## Quick start
+
+1. Download **SnapFX.exe** to a folder you can write to. For the illustrated guide, download and extract the ZIP.
+2. Run **SnapFX.exe**, press **Ctrl + Shift + 7** and drag across part of your screen.
+3. Add an arrow or hide private details, then select **Copy** or **Save**. Choose **Pin** to keep the image above your work.
+
+| Region screenshot | Start or stop video | Start or stop GIF |
+| :---: | :---: | :---: |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>7</kbd> | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>8</kbd> | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>9</kbd> |
+
+Use the number row. Click a shortcut on its tab to change it. **Minimize** keeps shortcuts active in the tray. **Quit** closes SnapFX.
+
+## Updates
+
+**Coming from v0.3.2 or earlier?** Quit SnapFX and replace the old EXE once. Starting with v0.3.3, SnapFX checks GitHub for stable releases after launch and every six hours while running.
+
+Open **Screenshot → ⚙ → Check for updates** any time. Use the same menu to turn off automatic checks. When an update appears, choose **Update** to download it. SnapFX verifies the file size and SHA-256 against GitHub. Save any open edits or pins, then choose **Restart to update**. Settings and saved captures stay in place.
 
 ## Capture and edit
 
-Choose a region, a window or all connected displays. For a long page, choose **Scrolling** and add overlapping sections as you scroll.
+<p align="center"><img src="media/editor.png" width="940" alt="SnapFX editor with an arrow pointing to a cabin beside a mountain lake"></p>
 
-Mark up a screenshot with arrows, text and numbered steps. Use **Copy text** for offline Windows OCR or **Pin** to keep an image above other windows. **Auto-save PNGs** stores the original before any redactions. Check the edited copy before sharing.
+- **Capture** a region, a visible window or all connected screens. For a long page, select **Scrolling**, scroll down about half a screen at a time and choose **Add frame** after each step.
+- **Annotate** with arrows, text and numbered steps. Check redactions before sharing. If you enable **Auto-save PNGs**, the original is saved before edits.
+- **Copy text** from an image with offline Windows OCR, or press **C** during region selection to copy a pixel’s hex color.
 
-## Record video and GIFs
+| Screenshot | Video | GIF |
+| :---: | :---: | :---: |
+| [![Screenshot controls](media/preview.png)](media/preview.png) | [![Video and audio settings](media/video.png)](media/video.png) | [![GIF settings](media/gif.png)](media/gif.png) |
 
-| Video | GIF |
-| --- | --- |
-| [![Video controls with optional system audio and microphone](media/video.png)](media/video.png) | [![GIF controls with size, frame rate and timer](media/gif.png)](media/gif.png) |
+## Record your screen
 
-Choose your capture area and settings. The shortcut starts recording when you finish selecting a region or window. Full screen starts immediately unless you set a countdown. Use the floating toolbar to pause and resume. Press the same shortcut again to stop and save.
+Choose **Video** or **GIF**, then select a region, a window or the full desktop. Keep the area visible while recording. Use the floating controls to pause or resume. Press the same shortcut again to stop and save. Select **Open captures** to find your files.
 
-- **Video** records H.264 MP4 at 24, 30 or 60 fps. You can enable system audio and the microphone separately or together. Both start off.
-- **GIF** records silent loops with a choice of width, frame rate and duration.
-- **Window** records whatever is visible inside the selected bounds. Keep the window uncovered. Moving, resizing or minimizing it ends the recording.
+- **MP4** supports H.264 video at 24, 30 or 60 fps. Enable system sound and the microphone independently or together. Both start off.
+- **GIF** records silent loops. Choose the width, frame rate and duration, or stop manually.
 
-Select **Open captures** to find your files. Windows N requires the Media Feature Pack for MP4 recording.
+## Requirements and feedback
 
-## Feedback
+SnapFX runs on 64-bit Windows 10 and 11. Windows N needs the Media Feature Pack for MP4. Offline text recognition needs the relevant Windows OCR language pack. This build is unsigned, so Windows may show an unknown publisher warning. [Download SHA-256 checksums](https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX-SHA256.txt).
 
-I build SnapFX as part of [SyFx](https://syfx.dev/). If something goes wrong, [open an issue](https://github.com/SyFxDev/SnapFX/issues) with your Windows version, the capture mode and what happened. Leave private information out of any screenshots you attach.
+I build SnapFX as part of [SyFx](https://syfx.dev/). If you run into a problem, [open an issue](https://github.com/SyFxDev/SnapFX/issues) with your Windows version, capture mode and the steps that led to it. Leave private details out of screenshots.
 
-This repository contains downloads, documentation and previews only. The SnapFX source code is private. [Third-party notices](THIRD-PARTY-NOTICES.txt) apply to the listed components.
+This repository hosts downloads, documentation and demos. The app source is private. [Third-party notices](THIRD-PARTY-NOTICES.txt)
+
