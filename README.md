@@ -6,7 +6,7 @@
 
 <p align="center"><a href="https://syfx.dev/snapfx/#demo"><img src="media/snapfx.gif" width="800" alt="Adding an arrow, hiding a location and copying the edited screenshot in SnapFX"></a></p>
 
-<p align="center"><a href="https://syfx.dev/snapfx/#demo"><strong>Watch the 33-second demo</strong></a> &nbsp; · &nbsp; <a href="media/snapfx.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="media/snapfx-vertical.mp4">Vertical MP4</a></p>
+<p align="center"><a href="https://syfx.dev/snapfx/#demo"><strong>Watch the 33-second demo</strong></a> &nbsp; · &nbsp; <a href="media/snapfx.mp4">Widescreen MP4</a> &nbsp; · &nbsp; <a href="media/snapfx-vertical.mp4">Vertical MP4</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/download/v0.3.2/SnapFX-Extended-Widescreen.mp4">Original 1080p60</a></p>
 
 ## Quick start
 
