@@ -2,6 +2,8 @@
 <p align="center"><strong>Take screenshots, record MP4 videos and make looping GIFs on Windows.</strong><br>One portable app. Captures stay on your PC.</p>
 <p align="center"><a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX.exe"><strong>Download for Windows x64</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest/download/SnapFX-Windows-x64.zip">Portable ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/latest">Release notes</a></p>
 
+<p align="center"><a href="https://syfx.dev/snapfx/#demo"><strong>▶ Watch the SnapFX release video (0:33)</strong></a> &nbsp; · &nbsp; <a href="https://github.com/SyFxDev/SnapFX/releases/download/v0.3.2/SnapFX-Extended-Widescreen.mp4">Download the original MP4 (1080p60)</a></p>
+
 <p align="center"><img src="media/editor.png" width="900" alt="SnapFX editor with an arrow pointing to a cabin beside a mountain lake"></p>
 
 ## Get started
